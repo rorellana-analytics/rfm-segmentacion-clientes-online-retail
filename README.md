@@ -25,7 +25,7 @@ Fecha de referencia: 10 de diciembre de 2011. Analicé 4,325 clientes identifica
 - Campeones y En riesgo comparten 4 de sus 10 productos principales.
 
 ## Visualizaciones
-![Gasto neto por segmento](Images/1_Segmentos.png)
+![Gasto neto por segmento](Images/1_Segmento.png)
 ![Sensibilidad del grupo](Images/2_Sensibilidad.png)
 ![Top 10 productos](Images/3_Top_10.png)
 ![Resultados](Images/Resultados.png)
