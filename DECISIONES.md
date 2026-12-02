@@ -6,7 +6,7 @@
 
 ## Datos y clientes
 
-- **Fecha de referencia:** 10-dic-2011 (último mes parcial).
+- **Fecha de referencia:** 10-dic-2011 (el último mes de datos es parcial).
 - **Clientes:** solo los que tienen `CustomerID` (4,362). Se excluyen 37 con gasto neto ≤ 0 (7 con exactamente 0). El RFM se calcula sobre 4,325.
 - **Sin `CustomerID`:** 24.8% de las líneas de productos, 14.7% de las ventas brutas y 15.4% del gasto neto. La concentración se mide solo sobre clientes identificados.
 - **Cálculo:** M es neto de cancelaciones; F y R usan solo facturas de venta.
@@ -16,9 +16,9 @@
 Las reglas se aplican en este orden:
 
 1. Campeones: R ≥ 4 y F ≥ 4.
-2. En riesgo – alto valor: R ≤ 2, F ≥ 4 y M ≥ 4.
+2. En riesgo - alto valor: R ≤ 2, F ≥ 4 y M ≥ 4.
 3. Leales: R ≥ 3 y F ≥ 3.
-4. Nuevos: R ≥ 4 y F ≤ 2.
+4. Nuevos / prometedores: R ≥ 4 y F ≤ 2.
 5. Perdidos: R ≤ 2 y F ≤ 2.
 6. Intermedios: el resto.
 
