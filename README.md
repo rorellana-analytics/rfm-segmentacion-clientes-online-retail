@@ -43,16 +43,12 @@ Fecha de referencia: 10 de diciembre de 2011. Analicé 4,325 clientes identifica
 - El RFM es descriptivo, no causal.
 - 37 clientes con gasto neto de cero o negativo quedan excluidos.
 
-## Contenido del repositorio
-- `analisis_rfm_online_retail.ipynb`: análisis completo.
-- `DECISIONES.md`: decisiones de análisis y sus razones.
-- `resumen_segmentos.csv`, `top_productos_por_segmento.csv` y demás CSV de resultados.
-- Libro de Tableau con los dashboards.
-
 ## Cómo reproducirlo
-1. Descarga los datos de la UCI y colócalos en `data/`.
-2. Ejecuta el cuaderno de principio a fin.
-3. Conecta los CSV generados a Tableau.
+
+1. Descarga *Online Retail* desde el [repositorio de la UCI](https://doi.org/10.24432/C5BW33) y guárdalo como `data/Online Retail.xlsx`. Los datos originales no se incluyen en este repositorio.
+2. Instala las dependencias: `pip install pandas numpy openpyxl`.
+3. Ejecuta el cuaderno `analisis_rfm_online_retail.ipynb` de principio a fin. Los CSV se generan en `resultados/`.
+4. Para ver los dashboards, abre `rfm-online-retail.twbx` en Tableau, o conecta los CSV de `resultados/` si quieres rehacerlos.
 
 ## Autor
 Rafael Ernesto Orellana Giménez
