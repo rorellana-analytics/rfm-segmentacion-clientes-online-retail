@@ -58,3 +58,16 @@ Fecha de referencia: 10 de diciembre de 2011. Analicé 4,325 clientes identifica
 Rafael Ernesto Orellana Giménez
 - LinkedIn: [https://www.linkedin.com/in/rafael-ernesto-orellana-gim%C3%A9nez-700346264/](https://www.linkedin.com/in/rafael-ernesto-orellana-gim%C3%A9nez-700346264/)
 - Correo: [rorellanagnez64@gmail.com](mailto:rorellanagnez64@gmail.com)
+
+## 📂 Estructura
+
+```text
+├── Images/                              # Capturas de las visualizaciones
+├── resultados/                          # CSV de resultados generados por el cuaderno
+├── .gitignore                           # Archivos que Git ignora
+├── DECISIONES.md                        # Decisiones de limpieza y método
+├── LICENSE                              # MIT (aplica al código, no a los datos)
+├── README.md                            # Documentación
+├── analisis_rfm_online_retail.ipynb     # Cuaderno principal
+└── rfm-online-retail.twbx               # Libro de Tableau con los dashboards
+```
