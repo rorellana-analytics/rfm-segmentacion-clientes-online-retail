@@ -73,7 +73,7 @@ Las decisiones de limpieza y método están en [DECISIONES.md](DECISIONES.md).
 1. Descarga *Online Retail* desde el [repositorio de la UCI](https://doi.org/10.24432/C5BW33) y guárdalo como `data/Online Retail.xlsx`.
 2. Instala las dependencias: `pip install pandas numpy openpyxl`.
 3. Ejecuta el cuaderno `analisis_rfm_online_retail.ipynb` de principio a fin. Los CSV se generan en `resultados/`.
-4. Para ver los dashboards, abre `rfm-online-retail.twbx` en Tableau, o conecta los CSV de `resultados/` si quieres rehacerlos.
+4. Para ver los dashboards, abre [Ver el dashboard interactivo en Tableau Public](https://public.tableau.com/authoring/SegmentacinRFMdeclientes-OnlineRetail/Resultados#1) en Tableau Public, o conecta los CSV de `resultados/` si quieres rehacerlos.
 
 ## Autor
 
