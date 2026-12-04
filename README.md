@@ -1,4 +1,4 @@
-# Análisis RFM de clientes: ¿quién concentra el gasto y quién se está perdiendo?
+# 📊 Análisis RFM de clientes: ¿quién concentra el gasto y quién se está perdiendo?
 
 Proyecto de portfolio con Python y Tableau sobre las compras de una tienda en línea.
 
