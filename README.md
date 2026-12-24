@@ -29,8 +29,10 @@ Fecha de referencia: 10 de diciembre de 2011. Se analizan 4,325 clientes identif
 ## Hallazgos
 
 - Los 1,112 clientes Campeones suman £5,636,005 (68.2% del gasto neto), unos £5,068 por cliente.
-- El grupo En riesgo tiene 174 clientes con la definición base, pero va de 26 a 418 según el corte elegido. Debe leerse como orden de magnitud.
+- El grupo "En riesgo" tiene 174 clientes con la definición base, pero va de 26 a 418 según el corte elegido. Debe leerse como orden de magnitud.
 - Campeones y En riesgo comparten 4 de sus 10 productos principales.
+
+¿Por qué reportar "En riesgo" como rango de sensibilidad (26 a 418, base 174)?: porque los umbrales RFM son una convención de negocio y no una frontera natural; mostrar la sensibilidad evita comprometer presupuesto sobre un tamaño de cohorte artificialmente exacto.
 
 ## Visualizaciones
 
@@ -52,10 +54,12 @@ Fecha de referencia: 10 de diciembre de 2011. Se analizan 4,325 clientes identif
 
 - El 24.8% de las líneas de producto y el 14.7% de las ventas brutas no tienen `CustomerID` y quedan fuera del RFM.
 - Los segmentos dependen de reglas y umbrales elegidos.
-- Es un solo año de datos, y En riesgo se define por inactividad dentro de ese periodo.
+- Es un solo año de datos, y "En riesgo" se define por inactividad dentro de ese periodo.
 - Algunos clientes son mayoristas con ciclos de compra largos.
 - El RFM es descriptivo, no causal.
 - 37 clientes con gasto neto de cero o negativo quedan excluidos.
+
+¿Cómo defender que el RFM no prueba ROI?: porque la segmentación describe comportamiento pasado (y además mezcla mayoristas con ciclos largos y deja fuera un 14.7% de ventas brutas sin CustomerID); la única forma de saber si una campaña funciona es con un test A/B o holdout incremental.
 
 ## 📂 Estructura
 
