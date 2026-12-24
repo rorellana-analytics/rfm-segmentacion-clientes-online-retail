@@ -2,6 +2,10 @@
 
 Proyecto de portfolio con Python y Tableau sobre las compras de una tienda en línea.
 
+## Resumen ejecutivo
+
+Este análisis RFM evalúa **4,325 clientes identificados** (£8.26M en gasto neto, corte al 10 de diciembre de 2011) para identificar dónde se concentra el ingreso y qué clientes están en riesgo de abandono. Los **1,112 Campeones** (25.7% de la base) concentran **£5,636,005 (68.2% del gasto neto)**, mientras que **174 clientes En riesgo - alto valor** representan **£396,376 (4.8%)** con una recencia mediana de 60 días (rango de sensibilidad: 26 a 418 clientes según el umbral elegido). Dado que *Campeones* y *En riesgo* comparten 4 de sus 10 productos principales, la hipótesis prioritaria es retener a los *Campeones* y testear campañas de reactivación dirigidas a *En riesgo* con ese catálogo compartido, midiéndolas mediante un experimento antes de escalar inversión.
+
 ## Pregunta de negocio
 
 ¿Qué clientes concentran el gasto de una tienda en línea y cuáles están dejando de comprar? La respuesta sirve para decidir dónde invertir en marketing.
